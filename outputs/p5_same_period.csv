@@ -1,0 +1,17 @@
+glacier,what,value,ci95,unit
+Baltoro,"thickness, Nov 2018 to Sep 2026",-0.495,0.092,m w.e./yr
+Baltoro,"thickness, Nov 2018 to Aug 2024",-0.368,0.094,m w.e./yr
+Biafo,"thickness, Dec 2018 to Sep 2026",-0.597,0.139,m w.e./yr
+Biafo,"thickness, Dec 2018 to Aug 2024",-0.347,0.126,m w.e./yr
+Baltoro,JJA temperature 2000-2024,0.537,0.794,C/decade
+Baltoro,JJA precipitation 2000-2024,0.02,0.013,m/decade
+Baltoro,calendar-year precipitation 2000-2024,0.003,0.062,m/decade
+Baltoro,JJA temperature 2000-2026,0.686,0.721,C/decade
+Baltoro,JJA precipitation 2000-2026,0.014,0.019,m/decade
+Baltoro,calendar-year precipitation 2000-2025,0.0,0.059,m/decade
+Biafo,JJA temperature 2000-2024,0.207,1.193,C/decade
+Biafo,JJA precipitation 2000-2024,0.017,0.041,m/decade
+Biafo,calendar-year precipitation 2000-2024,-0.001,0.055,m/decade
+Biafo,JJA temperature 2000-2026,0.47,1.214,C/decade
+Biafo,JJA precipitation 2000-2026,0.014,0.035,m/decade
+Biafo,calendar-year precipitation 2000-2025,-0.006,0.051,m/decade

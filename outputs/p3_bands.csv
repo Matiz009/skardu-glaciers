@@ -1,0 +1,34 @@
+glacier,group,band,area_km2,A_passes,A_cells,B_passes,B_repeat_cells,A_enough,B_enough,A_raw_m_yr,A_raw_ci,A_pen_m_yr,A_pen_ci,B_m_yr,B_ci
+Baltoro,trunk,3000,0.756,0,0,5,2,False,False,,,,,,
+Baltoro,trunk,3500,27.334,4,33,31,66,False,True,,,,,-0.563,0.276
+Baltoro,trunk,4000,81.922,8,156,56,128,True,True,-0.272,0.042,-0.445,0.155,-0.842,0.098
+Baltoro,trunk,4500,125.284,14,272,70,181,True,True,-0.162,0.077,-0.335,0.168,-0.695,0.114
+Baltoro,trunk,5000,133.515,14,134,88,103,True,True,0.176,0.069,0.006,0.162,-0.556,0.105
+Baltoro,trunk,5500,129.715,15,103,81,57,True,True,0.465,0.056,0.295,0.158,-0.336,0.116
+Baltoro,trunk,6000,90.958,7,35,38,19,True,False,0.647,0.102,0.476,0.179,,
+Baltoro,trunk,6500,48.827,7,20,30,6,False,False,,,,,,
+Baltoro,trunk,7000,17.159,3,7,14,5,False,False,,,,,,
+Baltoro,trunk,7500,3.335,0,0,5,1,False,False,,,,,,
+Baltoro,trunk,8000,0.23,0,0,0,0,False,False,,,,,,
+Baltoro,surge tributaries,3500,4.082,3,5,13,9,False,False,,,,,,
+Baltoro,surge tributaries,4000,9.986,2,6,19,15,False,False,,,,,,
+Baltoro,surge tributaries,4500,19.521,7,25,42,38,False,True,,,,,-0.281,0.356
+Baltoro,surge tributaries,5000,47.669,10,63,70,99,True,True,0.267,0.047,0.095,0.156,-0.431,0.093
+Baltoro,surge tributaries,5500,41.697,9,22,64,45,False,True,,,,,-0.367,0.142
+Baltoro,surge tributaries,6000,7.447,1,1,14,1,False,False,,,,,,
+Baltoro,surge tributaries,6500,0.546,0,0,0,0,False,False,,,,,,
+Biafo,trunk,3000,10.185,4,28,15,12,False,False,,,,,,
+Biafo,trunk,3500,29.028,9,67,35,68,True,True,-0.049,0.093,-0.222,0.176,-2.376,0.158
+Biafo,trunk,4000,68.393,10,120,54,147,True,True,-0.275,0.095,-0.446,0.175,-0.552,0.115
+Biafo,trunk,4500,125.782,11,245,58,227,True,True,0.17,0.065,-0.004,0.164,-0.613,0.185
+Biafo,trunk,5000,175.276,11,217,60,241,True,True,0.274,0.042,0.103,0.154,-0.683,0.133
+Biafo,trunk,5500,64.853,9,57,56,48,True,True,0.531,0.037,0.361,0.151,-0.337,0.215
+Biafo,trunk,6000,7.523,3,9,24,7,False,False,,,,,,
+Biafo,trunk,6500,0.081,0,0,0,0,False,False,,,,,,
+Biafo,surge tributaries,3500,0.059,2,1,8,1,False,False,,,,,,
+Biafo,surge tributaries,4000,5.934,7,9,28,15,False,False,,,,,,
+Biafo,surge tributaries,4500,21.86,7,31,32,41,True,True,-0.144,0.073,-0.317,0.166,-0.656,0.351
+Biafo,surge tributaries,5000,16.858,8,23,29,14,False,False,,,,,,
+Biafo,surge tributaries,5500,3.933,0,0,2,0,False,False,,,,,,
+Biafo,surge tributaries,6000,1.547,0,0,0,0,False,False,,,,,,
+Biafo,surge tributaries,6500,0.248,0,0,0,0,False,False,,,,,,

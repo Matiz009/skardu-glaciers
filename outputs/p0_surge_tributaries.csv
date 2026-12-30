@@ -1,0 +1,17 @@
+target,ID,Name,Glacier type,L1,L2,Area (km)2,Surge period,km_outside,in_rgi
+Baltoro Glacier,117,Unnamed,Main,35.624,76.167,5.0,Sometime between 2006 and 2014,1.69,RGI2000-v7.0-G-14-11985
+Baltoro Glacier,118,Unnamed,Main,35.653,76.184,1.2,1991-1996,1.07,RGI2000-v7.0-G-14-11991
+Baltoro Glacier,119,Liligo,Tributary,35.642,76.227,32.7,1991-1996,0.0,RGI2000-v7.0-G-14-11612
+Baltoro Glacier,128,Lungka,Main,35.788,76.356,4.7,1990-1998,1.29,
+Baltoro Glacier,129,Chagaran,Tributary,35.796,76.321,14.0,-,0.0,RGI2000-v7.0-G-14-11612
+Baltoro Glacier,130,Unnamed,Main,35.793,76.23,1.7,1993-1999,0.0,RGI2000-v7.0-G-14-11612
+Baltoro Glacier,131,South Hainablak (Hind Hainabrakk),Tributary,35.753,76.112,18.9,-,0.0,RGI2000-v7.0-G-14-11612
+Baltoro Glacier,132,Trango,Tributary,35.784,76.13,67.6,2011-2016,0.0,RGI2000-v7.0-G-14-11612
+Baltoro Glacier,133,North Choricho,Main,35.749,76.043,9.7,1993-1999,2.81,RGI2000-v7.0-G-14-12023
+Baltoro Glacier,134,Unnamed tributary of North Choricho,Tributary,35.762,76.054,2.2,Sometime between 2004 and 2013,1.23,RGI2000-v7.0-G-14-12023
+Baltoro Glacier,135,Borum,Main,35.771,76.041,6.2,1991-1996; 2004-2009,1.95,RGI2000-v7.0-G-14-12026
+Biafo Glacier,99,Uzun Brakk,Tributary,35.893,75.747,31.4,-,0.0,RGI2000-v7.0-G-14-23729
+Biafo Glacier,101,Tonga,Main,35.824,75.656,11.1,1990-1994; 2014-2016 and possibly continue,1.59,RGI2000-v7.0-G-14-11518
+Biafo Glacier,102,Unnamed,Main,35.749,75.79,5.6,1994-1998,0.0,RGI2000-v7.0-G-14-23729
+Biafo Glacier,103,Baintha Lukpar,Tributary,35.889,75.792,25.9,-,0.0,RGI2000-v7.0-G-14-23729
+Biafo Glacier,104,Unnamed,Main,35.863,75.817,2.6,1994-1998,1.23,RGI2000-v7.0-G-14-23747

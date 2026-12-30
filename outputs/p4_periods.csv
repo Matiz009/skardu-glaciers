@@ -1,0 +1,13 @@
+glacier,series,role,mean_2000_2018,mean_2019_2026,difference,low95,high95,detectable
+Baltoro,summer_temp_c,main,-6.8874,-5.9181,0.9693,0.0297,1.909,True
+Baltoro,snowfall_mwe,main,0.6486,0.5967,-0.0519,-0.1206,0.0168,False
+Baltoro,summer_temp_may_sep_c,context,-9.1582,-8.2644,0.8938,0.1746,1.613,True
+Baltoro,winter_snowfall_nov_apr_mwe,context,0.4368,0.3831,-0.0537,-0.1187,0.0113,False
+Baltoro,precip_mwe,context,0.6601,0.6175,-0.0426,-0.1087,0.0235,False
+Baltoro,snow_fraction,context,0.9818,0.9654,-0.0164,-0.0282,-0.0046,True
+Biafo,summer_temp_c,main,-4.1109,-2.9331,1.1777,-0.0965,2.452,False
+Biafo,snowfall_mwe,main,0.7883,0.7283,-0.06,-0.1439,0.0238,False
+Biafo,summer_temp_may_sep_c,context,-6.4944,-5.2339,1.2605,0.2772,2.2438,True
+Biafo,winter_snowfall_nov_apr_mwe,context,0.542,0.4822,-0.0598,-0.1375,0.0179,False
+Biafo,precip_mwe,context,0.8534,0.8296,-0.0238,-0.1002,0.0526,False
+Biafo,snow_fraction,context,0.9216,0.8765,-0.045,-0.0791,-0.011,True

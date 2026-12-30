@@ -1,0 +1,13 @@
+glacier,target,place,confidence,removed_km2
+Baltoro,1991,Liligo front,high,0.712
+Baltoro,2010,"Liligo west side and mouth, ice under rock kept",low,0.282
+Baltoro,2020,Liligo front,medium,1.613
+Baltoro,2020,river outlet,medium,0.019
+Baltoro,2026,Liligo front,medium,1.701
+Baltoro,2026,river outlet,medium,0.032
+Biafo,2010,"east margin, plants and stream",low,0.232
+Biafo,2010,pond at the front,medium,0.013
+Biafo,2020,"east margin, plants",medium,0.407
+Biafo,2020,lake at the front,high,0.111
+Biafo,2026,"east margin, plants",medium,0.5
+Biafo,2026,drained lake and new river channel,high,0.17

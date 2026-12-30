@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Is the Karakoram Anomaly ending? Glacier change near Skardu</title>
+<meta name="description" content="Two large glaciers near Skardu, Pakistan, kept almost the same area from 1991 to 2026, but their surfaces are now dropping faster.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M1 14 6 3l3 6 2-3 4 8z' fill='%23145c74'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#12303a;--soft:#4b636b;--ice:#e6f1f3;--line:#b9cfd4;--deep:#145c74;--then:#257de0;--now:#f47230;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:1.0625rem/1.6 "Avenir Next","Segoe UI Variable Text","Segoe UI",Roboto,"Noto Sans",sans-serif}
+.wrap{max-width:1160px;margin:0 auto;padding-inline:clamp(1rem,4vw,2.5rem)}
+.top{background:var(--ice);padding-block:clamp(2rem,5vw,3.8rem) clamp(1.6rem,4vw,2.6rem)}
+.see{background:var(--ice);padding-bottom:clamp(2.2rem,5vw,3.6rem)}
+h1,h2,h3{line-height:1.12;margin:0;text-wrap:balance;font-weight:650;letter-spacing:-.018em}
+h1{font-size:clamp(2.3rem,7vw,4.6rem);max-width:19ch}
+h2{font-size:clamp(1.55rem,3.6vw,2.3rem);margin-bottom:.8rem}
+h3{font-size:1.1rem;letter-spacing:0;margin:1.6rem 0 .3rem}
+p{margin:0 0 1rem;max-width:68ch}
+.lead{font-size:clamp(1.1rem,2.2vw,1.35rem);line-height:1.5;margin:1.4rem 0 0;max-width:58ch}
+section{padding-block:clamp(2.6rem,6vw,4.5rem)}
+.small{font-size:.9rem;line-height:1.5;color:var(--soft)}
+a{color:var(--deep)}
+:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+
+.compare{display:grid;gap:1.5rem 2rem;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.compare{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}}
+.slider{--p:50%;position:relative;aspect-ratio:4/3;overflow:hidden;background:#5b3a35}
+.slider img,.slider svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.slider path{fill:none;stroke:#ffe600;stroke-width:5}
+.after{position:absolute;inset:0;clip-path:inset(0 0 0 var(--p))}
+.plain path{display:none}
+.bar{position:absolute;top:0;bottom:0;left:var(--p);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
+.bar::after{content:"";position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 46 46' fill='none' stroke='%2312303a' stroke-width='3'%3E%3Cpath d='m18 15-8 8 8 8M28 15l8 8-8 8'/%3E%3C/svg%3E")}
+.slider input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.slider:has(input:focus-visible){outline:3px solid var(--deep);outline-offset:3px}
+.year{position:absolute;top:.7rem;padding:.1rem .6rem;background:var(--ink);color:#fff;font-weight:650;pointer-events:none}
+.km{position:absolute;left:1rem;bottom:.8rem;width:16.667%;border-bottom:3px solid #fff;color:#fff;font-size:.85rem;line-height:1.5;pointer-events:none;text-shadow:0 0 4px #000}
+.under{margin-top:.8rem}
+.under p{margin:0 0 .4rem}
+label{cursor:pointer;display:inline-flex;gap:.5rem;align-items:center;min-height:44px}
+input[type=checkbox]{flex:none;width:1.15rem;height:1.15rem;accent-color:var(--deep)}
+
+.places{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 .9rem;padding:0;border:0}
+.places button{font:inherit;font-weight:600;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:4px;padding:.45rem .9rem;min-height:44px;cursor:pointer}
+.places button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.map{width:100%;height:auto;display:block;background:#fff}
+.trunk{fill:var(--deep)}.surge{fill:#d08a2e}
+.map text{font-size:48px;fill:var(--ink);font-weight:600}
+.pin{fill:none;stroke:#c2182b;stroke-width:9}
+.key{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;margin:.6rem 0 0;padding:0;list-style:none}
+.key i{display:inline-block;width:.85rem;height:.85rem;margin-right:.45rem;vertical-align:-.08em}
+
+.charts{display:grid;gap:1.5rem 2.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));margin-top:.6rem}
+.charts svg{width:100%;height:auto;display:block;overflow:visible}
+.charts text{font-size:13px;fill:var(--soft)}
+.charts .gap{paint-order:stroke;stroke:#fff;stroke-width:5}.charts .on .gap,.charts .row:hover .gap{stroke:var(--ice)}
+.charts .hit{fill:transparent;cursor:pointer;outline:none}
+.charts g.row:hover .hit,.charts g.on .hit{fill:var(--ice)}
+.charts g.row:focus{outline:none}.charts g.row:focus-visible .hit{stroke:var(--deep);stroke-width:2}
+.read{min-height:4.7em;margin:.3rem 0 0;font-size:.95rem;line-height:1.5}
+.tools{display:flex;flex-wrap:wrap;gap:.2rem 1.6rem;align-items:center}
+.tools .key{margin:0}
+details{margin-top:1rem}summary{cursor:pointer;font-weight:600;color:var(--deep);min-height:44px;display:flex;align-items:center}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;font-size:.92rem;font-variant-numeric:tabular-nums;min-width:640px;width:100%}
+th,td{text-align:left;padding:.45rem .8rem .45rem 0;border-bottom:1px solid var(--line);font-weight:400}
+thead th{font-weight:650;vertical-align:bottom}
+
+.climate{background:var(--ice)}
+.two{display:grid;gap:0 3.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+ul.list{margin:0;padding-left:1.15rem;max-width:68ch}.list li{margin-bottom:.6rem}
+footer{background:var(--ink);color:#dce9ec;padding:2.5rem 0}
+footer .small{color:#dce9ec}footer a{color:#fff}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<h1>Is the Karakoram Anomaly ending?</h1>
+<p class="lead">While most of the world's glaciers shrank, many in the Karakoram held steady. At Baltoro and Biafo, two large glaciers near Skardu, that now appears to be weakening. Their area has barely changed since 1991, but their surfaces are dropping faster than before.</p>
+</div></header>
+
+<main>
+<div class="see"><div class="wrap compare">
+<div>
+<div class="places" role="group" aria-label="Choose a place">
+<button type="button" data-place="biafo" aria-pressed="true">Biafo</button>
+<button type="button" data-place="baltoro" aria-pressed="false">Baltoro</button>
+<button type="button" data-place="liligo" aria-pressed="false">Liligo</button>
+</div>
+<div class="slider" id="slider">
+<img id="img1991" src="biafo-1991.jpg" alt="Satellite image of the Biafo glacier front, 1991" width="1200" height="900">
+<svg viewBox="0 0 1200 900" aria-hidden="true"><path id="line1991" d="{{line_1991}}"/></svg>
+<div class="after"><img id="img2026" src="biafo-2026.jpg" alt="Satellite image of the Biafo glacier front, 2026" width="1200" height="900">
+<svg viewBox="0 0 1200 900" aria-hidden="true"><path id="line2026" d="{{line_2026}}"/></svg></div>
+<span class="year" style="left:.7rem">1991</span><span class="year" style="right:.7rem">2026</span>
+<span class="km">1 km</span>
+<div class="bar"></div>
+<input type="range" min="0" max="100" value="50" step="1" id="range" aria-label="Move between the 1991 and 2026 images">
+</div>
+<div class="under">
+<label><input type="checkbox" id="outlines" checked> Show glacier outlines (drawn by AI, reviewed by the author)</label>
+<p class="small">Landsat, false colour: clean ice and snow are blue, rock is brown to pink, plants are green. The lower glaciers are covered with rock. 1991: <span id="d1991">{{dates_1991}}</span>. 2026: <span id="d2026">{{dates_2026}}</span>.</p>
+</div>
+</div>
+<div class="where">
+<div aria-live="polite">
+<p class="say" data-say="biafo">Biafo's front moved back by {{Bia_termabs}} m from 1991 to 2026, and its area shrank by {{Bia_areaabs}} km². This depends on one plant-covered strip on the east side. If ice remains under it, the change is too small to detect.</p>
+<p class="say" data-say="baltoro" hidden>Baltoro shows no detectable change from 1991 to 2026: {{Bal_term}} m at the front and {{Bal_area}} km² in area.</p>
+<p class="say" data-say="liligo" hidden>Liligo is a surge-type tributary of Baltoro. It advanced about {{lil_a}} m between 1991 and 2000, then retreated about {{lil_b}} m between 2010 and 2020. Surges are not directly caused by climate, so it is kept apart from the main results.</p>
+</div>
+<svg class="map" viewBox="0 0 1220 985" role="img" aria-label="Map of Biafo and Baltoro glaciers, north and north-east of Skardu">
+{{map}}
+<text x="40" y="340">Biafo</text><text x="900" y="655">Baltoro</text>
+<rect x="{{skardu_x}}" y="{{skardu_y}}" width="22" height="22" transform="translate(-11 -11)" fill="#12303a"/><text x="{{skardu_x}}" y="{{skardu_y}}" dx="24" dy="12">Skardu</text>
+<path d="M960 930h200" stroke="#12303a" stroke-width="7"/><text x="960" y="905">20 km</text>
+<circle class="pin" id="pin" r="34"/>
+</svg>
+<ul class="key small"><li><i style="background:var(--deep)"></i>Main glacier</li><li><i style="background:#d08a2e"></i>Surge-type tributary</li><li><i style="border:2px solid #c2182b;border-radius:50%"></i>Image shown</li></ul>
+</div>
+</div></div>
+
+<section class="wrap" aria-labelledby="thick">
+<h2 id="thick">The ice is now thinning, even high up</h2>
+<p>From late 2018 to September 2026, the measured parts of the main glaciers dropped by {{Bal_Babs}} m per year at Baltoro and {{Bia_Babs}} m per year at Biafo. Averaged over 2000 to 2019–21, the change was too small to detect once the older heights are corrected for radar. At 5,500–6,000 m, ice that used to thicken is now thinning.</p>
+<div class="tools">
+<ul class="key small"><li><i style="background:var(--then);border-radius:50%"></i>2000 to 2019–21</li><li><i style="background:var(--now)"></i>Late 2018 to September 2026</li></ul>
+<label class="small"><input type="checkbox" id="radar" checked> Correct the 2000 heights for radar</label>
+</div>
+<div class="charts" id="charts"></div>
+<p class="small">Surface height change by elevation, in metres per year. Lines show 95% confidence intervals. Surge-type tributaries are left out. Baltoro also has a small area above 7,000 m with insufficient data. The radar used in 2000 saw below the snow surface; the correction is 3.4 ± 1.5 m (Gardelle and others, 2013).</p>
+<details><summary>Show the numbers as a table</summary><div class="scroll" tabindex="0" role="region" aria-label="Height change table"><table>
+<thead><tr><th scope="col">Glacier and elevation</th><th scope="col">2000 to 2019–21, not corrected (m/yr)</th><th scope="col">2000 to 2019–21, corrected (m/yr)</th><th scope="col">Late 2018 to Sept 2026 (m/yr)</th></tr></thead>
+<tbody>{{table}}</tbody></table></div></details>
+<h3>The end date changes the size of the loss</h3>
+<p>In water equivalent, the recent rate is {{Bal_Bw}} m per year at Baltoro and {{Bia_Bw}} at Biafo. If the record stops in August 2024, it is {{Bal_24}} and {{Bia_24}}. Either way it is faster than the earlier average.</p>
+</section>
+
+<section class="climate"><div class="wrap">
+<h2>Warmer summers, less certain snowfall</h2>
+<p>The faster loss is associated with warmer summers. Summers in 2019–2026 were {{Bal_dT}} °C warmer than in 2000–2018 at Baltoro, and {{Bia_dT}} °C at Biafo, where the change is not detectable. The brackets show the 95% range.</p>
+<p>Snowfall did not change detectably between those periods at either glacier. This does not prove what caused the thinning.</p>
+</div></section>
+
+<section class="wrap two">
+<div>
+<h2>How it was measured</h2>
+<h3>Area and front position</h3>
+<p>Landsat images at 30 m from July to September, for 1991, 2000, 2010, 2020 and 2026. The outlines start from the Randolph Glacier Inventory 7.0. They were drawn by AI and reviewed by the author. The upper boundary is fixed.</p>
+<h3>Thickness</h3>
+<p>ICESat-2 laser heights were compared with NASADEM radar heights from February 2000, after both were put on the same height reference. On stable ground without ice the two then agree, with a median difference of 0.0 m. The recent rate is the trend within ICESat-2 alone.</p>
+<h3>Climate</h3>
+<p>ERA5-Land monthly data: June to August temperature, and October to September snowfall.</p>
+</div>
+<div>
+<h2>What this cannot show</h2>
+<ul class="list">
+<li>There is no recent result above 6,000 m, which is about a quarter of Baltoro's main glacier. The rates are not whole-glacier averages.</li>
+<li>The recent record is under eight years. It is too short to say the anomaly has ended, and it cannot show when the change began.</li>
+<li>Biafo at 3,500–4,000 m dropped by about 2.4 m per year. This is unexplained. Without it, Biafo's rate is still about −0.59 m per year.</li>
+<li>Rock cover hides the ice edge, and the outlines were not checked in the field.</li>
+<li>ERA5-Land cells are about 10 km wide, which is coarse in steep mountains.</li>
+<li>Two glaciers cannot represent the whole Karakoram.</li>
+</ul>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">
+<p>Mati ul Rehman, December 2026</p>
+<p class="small">Data: Landsat (U.S. Geological Survey), <a href="https://doi.org/10.5067/ATLAS/ATL06.007">ICESat-2 ATL06</a>, <a href="https://doi.org/10.5067/MEaSUREs/NASADEM/NASADEM_HGT.001">NASADEM</a>, <a href="https://doi.org/10.5067/F6JMOVY5NAVZ">Randolph Glacier Inventory 7.0</a> and <a href="https://doi.org/10.5194/essd-13-4349-2021">ERA5-Land</a> (contains modified Copernicus Climate Change Service information). Radar correction: <a href="https://doi.org/10.5194/tc-7-1263-2013">Gardelle and others, 2013</a>.</p>
+</div></footer>
+
+<script type="application/json" id="data">{{data}}</script>
+<script>
+const D = JSON.parse(document.getElementById('data').textContent), $ = id => document.getElementById(id);
+const slider = $('slider'), range = $('range');
+const move = () => { slider.style.setProperty('--p', range.value + '%'); range.setAttribute('aria-valuetext', range.value + '% 1991, ' + (100 - range.value) + '% 2026'); };
+range.addEventListener('input', move); move();
+$('outlines').addEventListener('change', e => slider.classList.toggle('plain', !e.target.checked));
+const names = { biafo: 'Biafo glacier front', baltoro: 'Baltoro glacier front', liligo: 'Liligo tributary' };
+function show(p) {
+  for (const y of [1991, 2026]) {
+    const k = p + '-' + y;
+    $('img' + y).src = k + '.jpg'; $('img' + y).alt = `Satellite image of the ${names[p]}, ${y}`;
+    $('line' + y).setAttribute('d', D.lines[k]); $('d' + y).textContent = D.dates[k];
+  }
+  $('pin').setAttribute('cx', D.pins[p][0]); $('pin').setAttribute('cy', D.pins[p][1]);
+  document.querySelectorAll('[data-place]').forEach(b => b.setAttribute('aria-pressed', b.dataset.place === p));
+  document.querySelectorAll('[data-say]').forEach(b => b.hidden = b.dataset.say !== p);
+}
+document.querySelectorAll('[data-place]').forEach(b => b.addEventListener('click', () => show(b.dataset.place)));
+show('biafo');
+
+const L = 82, R = 392, RH = 34, T = 8, X = v => L + (v + 2.6) / 3.4 * (R - L);
+const num = v => (v < 0 ? '−' : '+') + (Math.round(Math.abs(v) * 100 + 1e-7) / 100).toFixed(2);
+const say = p => p[0] === null ? 'insufficient data' : `${num(p[0])} ± ${num(p[1]).slice(1)} m per year`;
+const picked = { Baltoro: 5500, Biafo: 5500 };
+function draw() {
+  const key = $('radar').checked ? 'cor' : 'raw';
+  $('charts').innerHTML = ['Baltoro', 'Biafo'].map(g => {
+    const rows = D.bands.filter(r => r.g === g && r.band <= 6500).sort((a, b) => b.band - a.band), h = T + rows.length * RH;
+    const mark = (p, y, c, dot) => p[0] === null ? '' : `<path d="M${X(p[0] - p[1])} ${y}H${X(p[0] + p[1])}" stroke="${c}" stroke-width="2.5"/>` +
+      (dot ? `<circle cx="${X(p[0])}" cy="${y}" r="5" fill="${c}" stroke="#fff" stroke-width="1.5"/>` : `<rect x="${X(p[0]) - 5}" y="${y - 5}" width="10" height="10" fill="${c}" stroke="#fff" stroke-width="1.5"/>`);
+    return `<div><h3 id="h${g}">${g}, main glacier</h3><svg viewBox="0 0 400 ${h + 24}" role="group" aria-labelledby="h${g}">` +
+      rows.map((r, i) => {
+        const y = T + i * RH, none = r[key][0] === null && r.b[0] === null;
+        return `<g class="row" tabindex="0" role="button" data-g="${g}" data-b="${r.band}" aria-label="${r.band} to ${r.band + 500} metres. 2000 to 2021: ${say(r[key])}. Since late 2018: ${say(r.b)}"><rect class="hit" x="0" y="${y + 1}" width="400" height="${RH - 2}"/>` +
+          `<text x="${L - 8}" y="${y + 21}" text-anchor="end">${r.band}–${r.band + 500}</text>` + [-2, -1].map(v => `<path d="M${X(v)} ${y}v${RH}" stroke="#d5e2e5"/>`).join('') + `<path d="M${X(0)} ${y}v${RH}" stroke="#4b636b" stroke-width="1.5"/>` +
+          mark(r[key], y + 11, '#257de0', 1) + mark(r.b, y + 23, '#f47230', 0) + (r[key][0] === null || r.b[0] === null ? `<text x="${X(-2.5)}" y="${y + 21}" class="gap">${none ? '' : r.b[0] === null ? 'recent: ' : 'earlier: '}insufficient data</text>` : '') + '</g>';
+      }).join('') + [-2, -1, 0].map(v => `<text x="${X(v)}" y="${h + 18}" text-anchor="middle">${v ? '−' + -v : 'no change'}</text>`).join('') +
+      `</svg><p class="read" id="r${g}" aria-live="polite"></p></div>`;
+  }).join('');
+  for (const g in picked) pick(g, picked[g]);
+}
+function pick(g, band) {
+  picked[g] = band;
+  const r = D.bands.find(r => r.g === g && r.band === band), key = $('radar').checked ? 'cor' : 'raw';
+  document.querySelectorAll(`.row[data-g=${g}]`).forEach(e => e.classList.toggle('on', +e.dataset.b === band));
+  $('r' + g).innerHTML = `<strong>${band.toLocaleString('en')}–${(band + 500).toLocaleString('en')} m</strong><br>2000 to 2019–21: ${say(r[key])}<br>Late 2018 to September 2026: ${say(r.b)}`;
+}
+const on = e => { const r = e.target.closest('.row'); if (r && picked[r.dataset.g] !== +r.dataset.b) pick(r.dataset.g, +r.dataset.b); };
+for (const t of ['pointerover', 'focusin', 'click']) $('charts').addEventListener(t, on);
+$('radar').addEventListener('change', draw); draw();
+</script>
+</body>
+</html>

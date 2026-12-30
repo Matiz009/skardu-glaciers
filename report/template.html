@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Is the Karakoram Anomaly Ending?</title><style>
+@page{size:A4;margin:14mm 17mm 13mm}
+body{font:10pt/1.42 Cambria,Georgia,serif;color:#191919;margin:0}
+h1,h2,th,figcaption,.meta{font-family:"Segoe UI",Arial,sans-serif}
+h1{font-size:19pt;line-height:1.15;margin:0 0 4pt}h2{font-size:12pt;margin:12pt 0 3pt;break-after:avoid}
+p{margin:0 0 6pt}.meta{color:#555;font-size:9pt;margin-bottom:9pt}
+ul{margin:0 0 6pt;padding-left:15pt}li{margin-bottom:2.5pt}
+.key{border-top:1.5pt solid #191919;border-bottom:.5pt solid #bbb;padding:6pt 0 2pt;margin-bottom:8pt}
+figure{margin:7pt 0 9pt;break-inside:avoid}figure img{width:100%;display:block}
+figcaption{font-size:8.3pt;line-height:1.35;color:#444;margin-top:3pt}
+table{border-collapse:collapse;width:100%;font-size:9pt;margin:3pt 0 4pt;break-inside:avoid}
+th{font-size:8.5pt;text-align:left;border-bottom:1pt solid #191919;padding:3pt 5pt}
+td{border-bottom:.4pt solid #ccc;padding:2.6pt 5pt;vertical-align:top}td:not(:first-child){white-space:nowrap}
+.refs{padding-left:15pt;font-size:8.4pt;line-height:1.33}.refs li{margin-bottom:2pt;overflow-wrap:anywhere}
+</style></head><body>
+<h1>Is the Karakoram Anomaly Ending?<br>Glacier Change near Skardu, 1990&ndash;2026</h1>
+<div class="meta">Mati ul Rehman &middot; December 2026 &middot; Baltoro and Biafo glaciers, Shigar basin, Pakistan</div>
+<div class="key"><p><b>Main result.</b> The area of both main glaciers changed very little from 1991 to 2026, but their surfaces have recently been dropping faster. From late 2018 to September 2026 the measured parts of the main glaciers lowered by {{Bal_Babs}} m per year (Baltoro) and {{Bia_Babs}} m per year (Biafo). Averaged over 2000 to 2019&ndash;21, the change was too small to detect once radar penetration is corrected. The faster loss is associated with warmer summers, but the climate evidence is weaker than the thickness evidence. Uncertainties are 95% confidence intervals for thickness and climate; for area and front position they are error margins.</p></div>
+
+<h2>1. Question</h2>
+<p>Most of the world's glaciers are shrinking. Many in the Karakoram stayed stable or gained a little ice in the early 2000s, which is called the Karakoram Anomaly [1]. This project asks three questions about two large glaciers. How did their area and front position change? Is the ice thinning faster now than in 2000&ndash;2020? How do the changes compare with temperature and snowfall? Stable or growing ice was treated as a possible answer from the start.</p>
+
+<h2>2. Study area</h2>
+<p>Baltoro (790 km², RGI2000-v7.0-G-14-11612) and Biafo (532 km², RGI2000-v7.0-G-14-23729) drain to the Shigar river north of Skardu [2]. Their lower parts are covered with rock. Several tributaries are surge-type: they can suddenly speed up and advance for reasons that are not directly climatic [3]. These were separated from the main glaciers (Figure 1), which make up 83% of Baltoro and 90% of Biafo.</p>
+<figure style="width:66%;margin-left:auto;margin-right:auto"><img src="../outputs/p6_study_area.png"><figcaption><b>Figure 1.</b> The two glaciers and their surge-type tributaries. Outlines: RGI 7.0. Tributary borders were drawn by AI for this project.</figcaption></figure>
+
+<h2>3. Data</h2>
+<ul><li><b>Images:</b> Landsat 5, 8 and 9 surface reflectance at 30 m, July&ndash;September, combined into one image for each of 1991, 2000, 2010, 2020 and 2026. Each uses 3 to 33 scenes from within two years of the target. 1991 replaces 1990 because Baltoro had only two usable scenes near 1990.</li>
+<li><b>Height:</b> NASADEM [4], measured by radar in February 2000, and ICESat-2 laser heights (ATL06 version 7 [5]), November 2018 to September 2026.</li>
+<li><b>Climate:</b> ERA5-Land monthly data [6], 1989 to 2026.</li></ul>
+
+<h2>4. Method</h2>
+<p><b>Area.</b> Outlines started from RGI 7.0 and were corrected only at the lower glacier and front; the upper boundary is fixed. <b>The outlines were drawn by AI and reviewed by the author.</b> The area error is half a pixel (15 m) along the edited edge. The front position error is 30 m per date.</p>
+<p><b>Thickness.</b> ICESat-2 heights refer to the ellipsoid and NASADEM heights to the EGM96 geoid, so NASADEM was first converted to the ellipsoid. On stable, ice-free ground this cut the median difference from {{Bal_raw}} to {{Bal_same}} m at Baltoro and from {{Bia_raw}} to {{Bia_same}} m at Biafo. The two were then aligned on stable ground [7], leaving a median of 0.0 m and a spread (NMAD) of {{Bal_nmad}} and {{Bia_nmad}} m. Slopes over 20°, poor-quality points, outliers and NASADEM pixels filled from other sources were removed.</p>
+<ul><li><b>Period A (2000 to 2019&ndash;21):</b> ICESat-2 minus NASADEM, using December&ndash;April passes to match the season of the radar flight. Radar sees below the snow surface, so 3.4 ± 1.5 m was added to the 2000 surface, a published Karakoram value [1]. Results are shown with and without it.</li>
+<li><b>Period B (November/December 2018 to September 2026):</b> the trend within ICESat-2, using all seasons and a seasonal cycle.</li>
+<li>Rates were averaged by 500 m elevation band, weighted by glacier area. Bands with too few passes are reported as "insufficient data". The two periods share 2019&ndash;2021 data, and this is included in the error of their difference. Water equivalent uses a density of 850 ± 60 kg/m³ [8].</li></ul>
+<p><b>Climate.</b> June&ndash;August temperature and October&ndash;September snowfall were averaged over each glacier. Trends are linear, with errors widened for year-to-year persistence.</p>
+
+<h2>5. Results</h2>
+<table><tr><th>Table 1. Summary, main glaciers only</th><th>Baltoro</th><th>Biafo</th></tr>
+<tr><td>Area change, 1991&ndash;2026 (km²)</td><td>{{Bal_area}}: no detectable change</td><td>{{Bia_area}}: small loss*</td></tr>
+<tr><td>Area change rate (km² per year)</td><td>{{Bal_area_rate}}</td><td>{{Bia_area_rate}}*</td></tr>
+<tr><td>Front position, 1991&ndash;2026 (m)</td><td>{{Bal_term}}: no detectable change</td><td>{{Bia_term}}: retreat*</td></tr>
+<tr><td>Height change, Period A, no radar correction (m per year)</td><td>{{Bal_A0}}</td><td>{{Bia_A0}}</td></tr>
+<tr><td>Height change, Period A, corrected (m per year)</td><td>{{Bal_A1}}</td><td>{{Bia_A1}}</td></tr>
+<tr><td><b>Height change, Period B (m per year)</b></td><td><b>{{Bal_B}}</b></td><td><b>{{Bia_B}}</b></td></tr>
+<tr><td><b>Period B minus A, corrected (m per year)</b></td><td><b>{{Bal_D1}}</b></td><td><b>{{Bia_D1}}</b></td></tr>
+<tr><td>Period B to September 2026 (m w.e. per year)</td><td>{{Bal_Bw}}</td><td>{{Bia_Bw}}</td></tr>
+<tr><td>Same, but only to August 2024</td><td>{{Bal_24}}</td><td>{{Bia_24}}</td></tr>
+<tr><td>Share of main glacier area measured in both periods</td><td>{{Bal_cov}}</td><td>{{Bia_cov}}</td></tr>
+<tr><td>Summer temperature trend, 1990&ndash;2026 (°C per decade)</td><td>{{Bal_temp}}</td><td>{{Bia_temp}}: not detectable</td></tr>
+<tr><td>Snowfall trend, 1990&ndash;2026 (m w.e. per decade)</td><td>{{Bal_snow}}</td><td>{{Bia_snow}}</td></tr></table>
+<p style="font-size:8.6pt">m w.e.: metres of water equivalent. * If the plant-covered strip on Biafo's east side still has ice underneath, the change is only {{strip_area}} km² and {{strip_len}} m, which is not detectable.</p>
+
+<p><b>Area and front.</b> Baltoro's front stayed in place for 35 years. Biafo's moved back a little, mostly after 2000, but this depends on one uncertain strip (see the note under Table 1). The surge-type tributary Liligo behaved very differently: it advanced about {{lil_a}} m between 1991 and 2000, then retreated about {{lil_b}} m between 2010 and 2020 (Figures 2 and 3). This is why such tributaries are kept apart.</p>
+<figure style="width:88%;margin-left:auto;margin-right:auto"><img src="../outputs/p6_before_after.png"><figcaption><b>Figure 2.</b> Before and after: Landsat composites for 1991 and 2026 (shortwave infrared, near infrared and red shown as red, green and blue). Clean ice and snow are blue, rock is brown to pink, plants are green. Yellow: outlines drawn by AI, reviewed by the author.</figcaption></figure>
+<figure><img src="../outputs/p6_terminus.png"><figcaption><b>Figure 3.</b> Front positions at the five dates over the 2026 image. Where lines overlap, the front did not move. Outlines drawn by AI, reviewed by the author.</figcaption></figure>
+<p><b>Thickness.</b> Both main glaciers thinned faster in Period B than in Period A, and the difference is larger than its uncertainty with or without the radar correction, so the thinning is accelerating. In Period A the lower ice thinned while the ice above 5,500 m thickened. In Period B every band with enough data thinned, including 5,500&ndash;6,000 m (Figure 4). On stable ground, which should not change, the same method gives {{Bal_stab}} and {{Bia_stab}} m per year. The result also holds when any single year is left out.</p>
+<p>The end date matters: the rate is lower if the record stops in August 2024 (Table 1), but it is still faster than in Period A. For surge-type tributaries the difference between periods is {{Bal_sD}} m per year at Baltoro ({{Bal_scov}} of their area) and {{Bia_sD}} at Biafo ({{Bia_scov}}), where it is not detectable.</p>
+<figure><img src="../outputs/p3_elevation_bands.png"><figcaption><b>Figure 4.</b> Height change by elevation band, main glaciers only.</figcaption></figure>
+<p><b>Climate.</b> Summers in 2019&ndash;2026 were warmer than in 2000&ndash;2018 by {{Bal_dT}} °C at Baltoro and {{Bia_dT}} °C at Biafo (95% range in brackets), so the change is detectable only at Baltoro. Snowfall changed by {{Bal_dS}} and {{Bia_dS}} m water equivalent, which is not detectable at either. The 1990&ndash;2026 snowfall decline comes mostly from the snowy early 1990s, and no trend is detectable when starting in 1995 or 2000 (Figure 5). The faster thinning is therefore associated with warmer summers, not clearly with less snow. This does not prove the cause.</p>
+<figure style="width:74%;margin-left:auto;margin-right:auto"><img src="../outputs/p4_climate.png"><figcaption><b>Figure 5.</b> Summer temperature and yearly snowfall over each glacier.</figcaption></figure>
+
+<h2>6. Comparison with other studies</h2>
+<ul><li><b>Shigar basin, 1973&ndash;2020</b> [9]: the largest glaciers changed little, which agrees with our result. The study reports basin-wide growth in 2010&ndash;2020; we see none at these two fronts, but its total covers 187 glaciers and the gain is smaller than its area error for a single date.</li>
+<li><b>Whole Karakoram, 2000&ndash;2024</b> [10]: near balance over the full period, then −0.257 ± 0.074 m water equivalent per year in 2019&ndash;2024. Our rates to August 2024 overlap with this. It uses the same satellite and NASADEM, so it is not fully independent.</li>
+<li><b>Baltoro from ASTER images</b> [11]: −0.22 ± 0.04 m water equivalent per year in 2012&ndash;2016 and −0.48 ± 0.06 in 2016&ndash;2021. This independent sensor also shows faster loss reaching higher ice. It suggests the loss began before ICESat-2 was launched. The rates do not exactly follow from the height changes printed in that paper, so their size is less certain.</li></ul>
+
+<h2>7. Limits</h2>
+<ul><li>There is no Period B result above 6,000 m, about a quarter of Baltoro's main glacier. The rates are not whole-glacier averages.</li>
+<li>Period B covers less than eight years. A few warm or dry years can weigh heavily, and the data cannot show when the change began.</li>
+<li>Biafo at 3,500&ndash;4,000 m dropped by about 2.4 m per year, which is unexplained. Without this band Biafo's Period B rate is still about −0.59 m per year.</li>
+<li>Radar penetration in 2000 is a regional average applied equally at all heights. It would need to be about 13 m (Baltoro) or 17 m (Biafo) to remove the difference between the periods.</li>
+<li>Rock cover hides the ice edge. The outlines were not checked in the field.</li>
+<li>ERA5-Land cells are about 10 km wide, which is coarse in steep mountains. Its snowfall is modelled and was not checked against stations here.</li>
+<li>Two glaciers cannot represent the whole Karakoram.</li></ul>
+
+<h2>8. Conclusion</h2>
+<p><i>Bullet points, to be written up in the author's own words:</i></p>
+<ul><li>Area alone suggests stability: Baltoro shows no detectable change, and Biafo at most a small loss.</li>
+<li>Thickness shows something different: near balance on average from 2000 to 2019&ndash;21, then clear thinning to 2026.</li>
+<li>Thinning now reaches 5,500&ndash;6,000 m, where the ice was thickening before.</li>
+<li>The timing matches warmer summers. It does not prove the cause.</li>
+<li>At these two glaciers the anomaly appears to be weakening. The record is too short to say that it has ended.</li>
+<li>Next steps: more ICESat-2 years, a second height source above 6,000 m, and more glaciers.</li></ul>
+
+<h2>References</h2>
+<ol class="refs"><li>Gardelle, J., Berthier, E., Arnaud, Y., Kääb, A. (2013). Region-wide glacier mass balances over the Pamir-Karakoram-Himalaya during 1999&ndash;2011. <i>The Cryosphere</i> 7, 1263&ndash;1286. doi.org/10.5194/tc-7-1263-2013</li>
+<li>RGI Consortium (2023). Randolph Glacier Inventory, Version 7. NSIDC. doi.org/10.5067/F6JMOVY5NAVZ</li>
+<li>Bhambri, R., Hewitt, K., Kawishwar, P., Pratap, B. (2017). Surge-type and surge-modified glaciers in the Karakoram. <i>Scientific Reports</i> 7. doi.org/10.1038/s41598-017-15473-8</li>
+<li>NASA JPL (2020). NASADEM Merged DEM Global 1 arc second V001. doi.org/10.5067/MEaSUREs/NASADEM/NASADEM_HGT.001</li>
+<li>Smith, B., et al. (2025). ATLAS/ICESat-2 L3A Land Ice Height, Version 7. NSIDC. doi.org/10.5067/ATLAS/ATL06.007</li>
+<li>Muñoz-Sabater, J., et al. (2021). ERA5-Land: a state-of-the-art global reanalysis dataset for land applications. <i>Earth System Science Data</i> 13, 4349&ndash;4383. doi.org/10.5194/essd-13-4349-2021</li>
+<li>Nuth, C., Kääb, A. (2011). Co-registration and bias corrections of satellite elevation data sets for quantifying glacier thickness change. <i>The Cryosphere</i> 5, 271&ndash;290. doi.org/10.5194/tc-5-271-2011</li>
+<li>Huss, M. (2013). Density assumptions for converting geodetic glacier volume change to mass change. <i>The Cryosphere</i> 7, 877&ndash;887. doi.org/10.5194/tc-7-877-2013</li>
+<li>Ali, S., Khan, G., Qureshi, J. A., Hassan, M., Kheirandish, S. (2023). Climatic and topographic controls on glacial changes (1973&ndash;2020) in Shigar Basin, Central Karakoram, Northern Pakistan. <i>Environmental Science and Pollution Research</i> 30, 74889&ndash;74899. doi.org/10.1007/s11356-023-27648-0</li>
+<li>Yu, A., Shi, H., Wang, H., Jiao, Z., Wang, P., Gao, C., Schuh, H. (2026). Investigation of glacier mass balance based on multi-source observation in the Karakoram over the past 25 years. <i>PLOS One</i> 21(10), e0358980. doi.org/10.1371/journal.pone.0358980</li>
+<li>Mandal, A., Bhardwaj, A., Azam, M. F., Vishwakarma, B. D., Angchuk, T. (2026). Geodetic mass balance reveals enhanced up-glacier thinning in four major High Mountain Asia glaciers. <i>Regional Environmental Change</i> 26. doi.org/10.1007/s10113-026-02563-5</li></ol>
+<p class="refs" style="padding:0">Landsat images courtesy of the U.S. Geological Survey, processed in Google Earth Engine. Contains modified Copernicus Climate Change Service information (ERA5-Land).</p>
+</body></html>

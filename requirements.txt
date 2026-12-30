@@ -1,0 +1,13 @@
+earthengine-api
+earthaccess
+icepyx
+geopandas
+pyogrio
+shapely
+pyproj
+rasterio
+h5py
+numpy
+pandas
+scipy
+matplotlib

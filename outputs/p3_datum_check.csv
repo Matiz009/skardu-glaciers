@@ -1,0 +1,9 @@
+glacier,step,points,median_m,nmad_m
+Baltoro,no datum step,3316,-24.208,3.371
+Baltoro,same datum,3314,-0.428,3.07
+Baltoro,"+ shift x,y",3314,-0.459,3.014
+Baltoro,+ shift z,3314,0.016,3.014
+Biafo,no datum step,5777,-27.316,3.47
+Biafo,same datum,5777,-0.173,3.418
+Biafo,"+ shift x,y",5777,-0.183,3.401
+Biafo,+ shift z,5777,0.01,3.401

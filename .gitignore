@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# credentials
+.env
+.env.*
+.netrc
+_netrc
+.urs_cookies
+*credentials*.json
+# data (rebuild from src/)
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+# large rasters / point clouds anywhere
+*.tif
+*.tiff
+*.vrt
+*.h5
+*.nc
+*.parquet
+# QGIS temp
+*.gpkg-wal
+*.gpkg-shm
+
+# Vercel link
+.vercel/
