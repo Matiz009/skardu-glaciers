@@ -3,6 +3,7 @@
 Text comes from src/p7_template.html. Numbers are filled from outputs/*.csv (same values as the report).
 """
 import json
+import shutil
 
 import geopandas as gpd
 import numpy as np
@@ -95,6 +96,7 @@ def main():
         html = html.replace("{{" + a + "}}", b if a == "data" else b.replace(" ± ", "\u00a0±\u00a0"))
     assert "{{" not in html, html[html.index("{{"):][:60]
     (SITE / "index.html").write_text(html, encoding="utf-8")
+    shutil.copy(ROOT / "report" / "skardu_glaciers_report.pdf", SITE)
     for f in sorted(SITE.iterdir()):
         print(f.name, f"{f.stat().st_size / 1024:.0f} KB")
 
